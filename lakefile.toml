@@ -1,9 +1,12 @@
-name = "WOWII393b"
+name = "WOWII393bc"
 version = "0.1.0"
-defaultTargets = ["WOWII393b"]
+defaultTargets = ["WOWII393b", "WOWII393c"]
 
 [[lean_lib]]
 name = "WOWII393b"
+
+[[lean_lib]]
+name = "WOWII393c"
 
 [[require]]
 name = "mathlib"
